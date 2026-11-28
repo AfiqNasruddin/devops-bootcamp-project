@@ -57,3 +57,4 @@ terraform/generated-key.pem
 
 # AI Coding Agent Ignore Configurations
 .opencodeignore
+.devcontainer
